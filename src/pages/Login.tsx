@@ -144,14 +144,14 @@ const Login: React.FC = () => {
   }
 
   return (
-    <div className="w-full h-[1100px] pt-10 bg-white">
+    <div className="w-full h-275 pt-10 bg-white">
       <LoginModal
         successChecking={signUpSuccess}
         errorMessage={signUpError}
         successChecking1={signUpFailed}
       />
 
-      <div className="w-[90%] h-[900px] flex m-auto overflow-hidden rounded-4xl relative bg-[url(testPhoto1.jpg)] bg-fixed bg-cover bg-no-repeat test-test">
+      <div className="w-[90%] h-225 flex m-auto overflow-hidden rounded-4xl relative bg-[url(testPhoto1.jpg)] bg-fixed bg-cover bg-no-repeat test-test">
         <svg
           className="absolute top-0 left-[30%] flex-initial h-[101%] z-5"
           viewBox="0 0 400 800"
@@ -210,7 +210,7 @@ const Login: React.FC = () => {
 
           <form
             onSubmit={handledSubmit}
-            className="w-full h-[400px] flex flex-col gap-9 items-center justify-center gap-3"
+            className="w-full h-100 flex flex-col gap-9 items-center justify-center"
           >
             <div
               className={`w-125 min-w-75 h-17.5 inputbox ${
@@ -241,7 +241,7 @@ const Login: React.FC = () => {
                   } as React.CSSProperties
                 }
                 className={`after:text-base after:text-red-600 after:font-Runtime after:absolute after:bottom-0 after:left-0 after:w-full
-               after:z-100 after:content-(--contents) after:pl-[10px] after:not-italic`}
+               after:z-100 after:content-(--contents) after:pl-2.5 after:not-italic`}
               ></i>
             </div>
 
@@ -278,10 +278,10 @@ const Login: React.FC = () => {
                   } as React.CSSProperties
                 }
                 className={`after:text-base after:text-red-600 after:font-Runtime after:absolute after:bottom-0 after:left-0 after:w-full
-               after:z-100 after:content-(--contents) after:pl-[10px] after:not-italic`}
+               after:z-100 after:content-(--contents) after:pl-2.5 after:not-italic`}
               ></i>
               <span
-                className="size-[50px] absolute z-30 top-4 left-[90%] text-center py-1.5 cursor-pointer"
+                className="size-12.5 absolute z-30 top-4 left-[90%] text-center py-1.5 cursor-pointer"
                 onClick={(e) => showPassword(inputShowPassword, e)}
               >
                 <FaEyeSlash size={"1.4rem"} color={"white"} />
@@ -349,21 +349,21 @@ const Login: React.FC = () => {
           </div>
 
           <div
-            className="w-[100px] h-[90px] bg-white ml-auto flex items-center justify-center relative rounded-bl-[55px]
-                    after:size-[40px] after:absolute after:top-0 after:right-full after:bg-red-400
+            className="w-25 h-22.5 bg-white ml-auto flex items-center justify-center relative rounded-bl-[55px]
+                    after:size-10 after:absolute after:top-0 after:right-full after:bg-red-400
                 after:content-[''] after:rounded-[50%] after:shadow-[20px_-15px_blue] 
-                    before:size-[40px] before:absolute before:top-[100%] before:right-0 before:-bg-red-400
+                    before:size-10 before:absolute before:top-full before:right-0 before:-bg-red-400
                 before:content-[''] before:rounded-[50%] before:shadow-[20px_-15px_blue]"
           >
-            <span className="size-[60px] rounded-[50%] flex items-center justify-center bg-red-600">
+            <span className="size-15 rounded-[50%] flex items-center justify-center bg-red-600">
               X
             </span>
             {/* the button will be styled as a blobs wavy */}
           </div>
 
-          <div className="w-[300px] h-full ml-auto relative">
+          <div className="w-75 h-full ml-auto relative">
             {/* <a href="">TERMS & CONDITIONS</a> */}
-            <div className=" w-[400px] h-[100px] -rotate-90 absolute top-[40%] translate-x-[50px]">
+            <div className=" w-100 h-25 -rotate-90 absolute top-[40%] translate-x-12.5">
               <img
                 src="train-header-right.png"
                 alt="train-photo"
