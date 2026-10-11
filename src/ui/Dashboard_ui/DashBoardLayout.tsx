@@ -6,6 +6,7 @@ import { FaEye } from "react-icons/fa";
 import DashBoard_Map from "./Dashboard_Map";
 import DashBoard_NearbyTrain from "./Dashboard_NearbyTrain";
 import DashBoard_Updates from "./Dashboard_Updates";
+import DashBoard_Bookings from "./Dashboard_Booking";
 
 const DashBoardLayout: React.FC = () => {
   return (
@@ -147,7 +148,7 @@ const DashBoardLayout: React.FC = () => {
         </div>
       </div>
 
-      <div className="flex-2 grid grid-cols-4 ml-[20%] gap-1.5 h-[1000px] pb-5 pl-0">
+      <div className="flex-2 grid grid-cols-4 ml-[20%] gap-1.5 pb-5 pl-0">
         {/* //Once i insert all components and styling to each grids elements. i */}
         {/* will remove the fixed background  */}
         <div className="bg-white col-span-full">
@@ -218,8 +219,17 @@ const DashBoardLayout: React.FC = () => {
         <div className="bg-red-400 rounded-2xl mr-2.5 row-span-2 px-1.5 overflow-hidden">
           <DashBoard_Updates />
         </div>
-        <div className="bg-green-400 col-span-3  rounded-2xl ml-2.5 row-span-2"></div>
-        <div className="bg-green-400 rounded-2xl mr-2.5 "></div>
+        <div className="bg-green-200 col-span-3 rounded-2xl ml-2.5 row-span-2 p-2.5">
+          <DashBoard_Bookings />
+        </div>
+        <div className="bg-green-400 rounded-2xl mr-2.5">
+          {/* This will be a slider of adverstizing of nice vacations locations and discounts */}
+          <img
+            src="testPhoto1.jpg"
+            alt="Advert"
+            className="size-full object-cover object-center rounded-2xl"
+          />
+        </div>
       </div>
     </div>
 
