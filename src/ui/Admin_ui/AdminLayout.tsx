@@ -1,6 +1,8 @@
 import React from "react";
 import { FaEye } from "react-icons/fa";
 import DashBoardSearch from "../Dashboard_ui/Dashboard_Search";
+import AdminBookingOverview from "./Admin_booking_overview";
+import AdminRevenueOverview from "./Admin_revenue_overview";
 
 const AdminLayout: React.FC = () => {
   return (
@@ -155,7 +157,7 @@ const AdminLayout: React.FC = () => {
               Here's what's happening with your railway system today.
             </p>
           </div>
-          <div className="w-full h-[125px] flex pl-2.5">
+          <div className="w-full h-[145px] flex pl-2.5">
             <div className="w-[280px] h-[130px] relative overflow-hidden p-2.5 bg-red-500 rounded-lg mx-1.5">
               <div className="flex items-center gap-2.5">
                 <FaEye size={"2.4rem"} />
@@ -226,10 +228,10 @@ const AdminLayout: React.FC = () => {
         </div>
 
         <div className="bg-red-400 col-span-2 ml-2.5 rounded-2xl">
-          {/* <DashBoardCMP /> */}
+          <AdminBookingOverview />
         </div>
         <div className="bg-blue-400 row-span-2 rounded-2xl p-1">
-          {/* <DashBoard_Map /> */}
+          <AdminRevenueOverview />
         </div>
         <div className="bg-gray-800 rounded-2xl mr-2.5 px-1.5 py-2.5">
           {/* <DashBoard_NearbyTrain /> */}
