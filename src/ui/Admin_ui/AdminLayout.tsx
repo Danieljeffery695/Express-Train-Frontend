@@ -3,6 +3,7 @@ import { FaEye } from "react-icons/fa";
 import DashBoardSearch from "../Dashboard_ui/Dashboard_Search";
 import AdminBookingOverview from "./Admin_booking_overview";
 import AdminRevenueOverview from "./Admin_revenue_overview";
+import AdminNotifications from "./Admin_notifications";
 
 const AdminLayout: React.FC = () => {
   return (
@@ -234,7 +235,7 @@ const AdminLayout: React.FC = () => {
           <AdminRevenueOverview />
         </div>
         <div className="bg-gray-800 rounded-2xl mr-2.5 px-1.5 py-2.5">
-          {/* <DashBoard_NearbyTrain /> */}
+          <AdminNotifications />
         </div>
         <div className="bg-yellow-400 col-span-2 rounded-2xl ml-2.5">
           {/* <DashBoard_CMP1 /> */}
