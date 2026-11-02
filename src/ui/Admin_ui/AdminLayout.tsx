@@ -4,7 +4,8 @@ import DashBoardSearch from "../Dashboard_ui/Dashboard_Search";
 import AdminBookingOverview from "./Admin_booking_overview";
 import AdminRevenueOverview from "./Admin_revenue_overview";
 import AdminNotifications from "./Admin_notifications";
-
+import AdminQuickAction from "./Admin_Quick_Action";
+import AdminStationMap from "./Admin_StationMap";
 const AdminLayout: React.FC = () => {
   return (
     <div className="w-full h-full flex">
@@ -241,18 +242,13 @@ const AdminLayout: React.FC = () => {
           {/* <DashBoard_CMP1 /> */}
         </div>
         <div className="bg-red-400 rounded-2xl mr-2.5 row-span-2 px-1.5 overflow-hidden">
-          {/* <DashBoard_Updates /> */}
+          <AdminQuickAction />
         </div>
         <div className="bg-green-200 col-span-3 rounded-2xl ml-2.5 row-span-2 p-2.5">
           {/* <DashBoard_Bookings /> */}
         </div>
         <div className="bg-green-400 rounded-2xl mr-2.5">
-          {/* This will be a slider of adverstizing of nice vacations locations and discounts */}
-          <img
-            src="testPhoto1.jpg"
-            alt="Advert"
-            className="size-full object-cover object-center rounded-2xl"
-          />
+          <AdminStationMap />
         </div>
       </div>
     </div>
